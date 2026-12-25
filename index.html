@@ -1,0 +1,1056 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CyberSafe 2.0 | Stay Safe. Stay Smart. Stay Secure.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Sticky Top Navigation Bar -->
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="#home" class="brand" aria-label="CyberSafe 2.0 Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            <path d="M9 12l2 2 4-4"></path>
+          </svg>
+        </span>
+        <span class="brand-text">Cyber<span>Safe</span> <em class="brand-version">2.0</em></span>
+      </a>
+
+      <ul class="nav-links" id="nav-menu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#dashboard" class="nav-link">Dashboard</a></li>
+        <li><a href="#threats" class="nav-link">Threats</a></li>
+        <li><a href="#security-toolkit" class="nav-link">Security Toolkit</a></li>
+        <li><a href="#security-tips" class="nav-link">Security Tips</a></li>
+        <li><a href="#knowledge-center" class="nav-link">Knowledge Center</a></li>
+        <li><a href="#quiz" class="nav-link">Quiz</a></li>
+        <li><a href="#my-progress" class="nav-link">My Progress</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-controls">
+        <button
+          class="theme-toggle"
+          id="theme-toggle"
+          type="button"
+          aria-label="Switch to light mode"
+          aria-pressed="false"
+          title="Switch Light / Dark Mode"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <span class="theme-label" id="theme-label">Light</span>
+        </button>
+
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+        >
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. Hero Section -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>CyberSafe 2.0 &bull; Stay Safe. Stay Smart. Stay Secure.</span>
+          </div>
+
+          <h1 class="hero-title">Stay Safe in the <span class="gradient-text">Digital World</span></h1>
+
+          <p class="hero-description">
+            CyberSafe 2.0 is an interactive cybersecurity awareness platform designed to help you
+            spot digital threats, test real-world security habits, analyze suspicious messages safely,
+            and track your learning progress from beginner to advanced.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#dashboard" class="btn btn-primary" id="get-started-btn">
+              <span>Get Started</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#security-toolkit" class="btn btn-outline">Open Security Toolkit</a>
+            <a href="#quiz" class="btn btn-outline">Take Leveled Quiz</a>
+          </div>
+
+          <div class="hero-highlights">
+            <div class="highlight-item">
+              <strong>8 Cyber Threats</strong>
+              <span>Deep educational guides</span>
+            </div>
+            <div class="highlight-item">
+              <strong>4 Security Tools</strong>
+              <span>Local browser analyzers</span>
+            </div>
+            <div class="highlight-item">
+              <strong>30+ Quiz Questions</strong>
+              <span>Beginner to Advanced</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="cyber-shield-card">
+            <div class="orbit-ring ring-outer"></div>
+            <div class="orbit-ring ring-inner"></div>
+            <div class="shield-core">
+              <svg viewBox="0 0 64 64" fill="none">
+                <path
+                  d="M32 6L10 15V30C10 44.5 19.4 56.8 32 60C44.6 56.8 54 44.5 54 30V15L32 6Z"
+                  stroke="url(#shieldGrad)"
+                  stroke-width="2.5"
+                  fill="rgba(14, 165, 233, 0.12)"
+                />
+                <rect x="24" y="29" width="16" height="12" rx="2.5" stroke="#38bdf8" stroke-width="2.2" />
+                <path d="M27 29V24.5C27 21.5 29.2 19 32 19C34.8 19 37 21.5 37 24.5V29" stroke="#22d3ee" stroke-width="2.2" stroke-linecap="round" />
+                <circle cx="32" cy="35" r="1.8" fill="#22d3ee" />
+                <defs>
+                  <linearGradient id="shieldGrad" x1="10" y1="6" x2="54" y2="60" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#38bdf8" />
+                    <stop offset="1" stop-color="#22d3ee" />
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+            <div class="floating-pill pill-top">
+              <span class="pill-dot"></span> Phishing Defense
+            </div>
+            <div class="floating-pill pill-bottom">
+              <span class="pill-dot"></span> 2FA Active
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Interactive Home Dashboard -->
+    <section class="section section-alt" id="dashboard">
+      <div class="container">
+        <div class="dashboard-header reveal">
+          <div>
+            <span class="section-tag">Learning Command Center</span>
+            <h2 class="section-title">Welcome back, <span id="dashboard-user-name" class="gradient-text">Learner</span></h2>
+            <p class="section-subtitle">
+              Track your cybersecurity readiness, explore daily insights, and jump straight into interactive defense tools.
+            </p>
+          </div>
+          <div class="dashboard-quick-actions">
+            <a href="#threats" class="btn btn-outline btn-sm">Study Threats</a>
+            <a href="#quiz" class="btn btn-primary btn-sm">Start Quiz</a>
+          </div>
+        </div>
+
+        <!-- Dynamic KPI Metrics -->
+        <div class="dashboard-stats-grid reveal">
+          <article class="stat-card">
+            <span class="stat-label">Total Cybersecurity Topics</span>
+            <strong class="stat-value" id="stat-total-topics">37</strong>
+            <span class="stat-meta" id="stat-topics-detail">8 Threats &bull; 9 Tips &bull; 20 Terms</span>
+          </article>
+
+          <article class="stat-card">
+            <span class="stat-label">Available Security Tools</span>
+            <strong class="stat-value" id="stat-total-tools">4</strong>
+            <span class="stat-meta" id="stat-tools-used">0 / 4 explored locally</span>
+          </article>
+
+          <article class="stat-card">
+            <span class="stat-label">Quizzes Completed</span>
+            <strong class="stat-value" id="stat-quizzes-done">0</strong>
+            <span class="stat-meta" id="stat-quiz-best">Best score: Not attempted yet</span>
+          </article>
+
+          <article class="stat-card">
+            <span class="stat-label">Overall Learning Progress</span>
+            <strong class="stat-value" id="stat-learning-progress">0%</strong>
+            <div class="mini-progress-track" aria-hidden="true">
+              <div class="mini-progress-fill" id="stat-progress-bar"></div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Visual Charts + Daily Tip + Recent Activity -->
+        <div class="dashboard-main-grid">
+          <!-- Visual Charts Panel -->
+          <div class="dashboard-panel reveal">
+            <div class="panel-header">
+              <h3>Learning Statistics &amp; Charts</h3>
+              <span class="panel-badge">Live Local Metrics</span>
+            </div>
+
+            <div class="charts-layout">
+              <div class="donut-chart-wrap">
+                <svg class="donut-chart" viewBox="0 0 120 120" aria-label="Overall learning mastery chart">
+                  <circle class="donut-track" cx="60" cy="60" r="48"></circle>
+                  <circle class="donut-progress" id="dashboard-donut-ring" cx="60" cy="60" r="48"></circle>
+                </svg>
+                <div class="donut-center">
+                  <strong id="dashboard-donut-value">0%</strong>
+                  <span>Mastery</span>
+                </div>
+              </div>
+
+              <div class="bar-chart-list" id="dashboard-bar-chart">
+                <div class="bar-row">
+                  <div class="bar-meta"><span>Threats Studied</span><strong id="chart-threats-label">0 / 8</strong></div>
+                  <div class="bar-track"><div class="bar-fill" id="chart-threats-bar"></div></div>
+                </div>
+                <div class="bar-row">
+                  <div class="bar-meta"><span>Tips Reviewed</span><strong id="chart-tips-label">0 / 9</strong></div>
+                  <div class="bar-track"><div class="bar-fill" id="chart-tips-bar"></div></div>
+                </div>
+                <div class="bar-row">
+                  <div class="bar-meta"><span>Beginner Quiz Best</span><strong id="chart-beg-label">0%</strong></div>
+                  <div class="bar-track"><div class="bar-fill" id="chart-beg-bar"></div></div>
+                </div>
+                <div class="bar-row">
+                  <div class="bar-meta"><span>Intermediate Quiz Best</span><strong id="chart-int-label">0%</strong></div>
+                  <div class="bar-track"><div class="bar-fill" id="chart-int-bar"></div></div>
+                </div>
+                <div class="bar-row">
+                  <div class="bar-meta"><span>Advanced Quiz Best</span><strong id="chart-adv-label">0%</strong></div>
+                  <div class="bar-track"><div class="bar-fill" id="chart-adv-bar"></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Daily Tip & Quick Access Panel -->
+          <div class="dashboard-stack">
+            <div class="dashboard-panel reveal">
+              <div class="panel-header">
+                <h3>Daily Cybersecurity Tip</h3>
+                <span class="panel-badge" id="daily-tip-date">Today</span>
+              </div>
+              <p class="daily-tip-text" id="daily-tip-text">Loading daily tip...</p>
+              <div class="panel-actions">
+                <button type="button" class="btn btn-outline btn-sm" id="dashboard-next-tip-btn">Another Tip</button>
+                <a href="#security-tips" class="btn btn-primary btn-sm">All Security Tips</a>
+              </div>
+            </div>
+
+            <div class="dashboard-panel reveal">
+              <div class="panel-header">
+                <h3>Quick Access Tools</h3>
+                <span class="panel-badge">Browser-Only</span>
+              </div>
+              <div class="quick-access-grid">
+                <a href="#tool-password" class="quick-tool-link">Password Checker</a>
+                <a href="#tool-phishing" class="quick-tool-link">Phishing Checker</a>
+                <a href="#tool-url" class="quick-tool-link">URL Inspector</a>
+                <a href="#knowledge-center" class="quick-tool-link">Knowledge Base</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Recent Activities Panel -->
+        <div class="dashboard-panel activity-panel reveal">
+          <div class="panel-header">
+            <h3>Recent Learning Activities</h3>
+            <a href="#my-progress" class="panel-link">Manage Progress &rarr;</a>
+          </div>
+          <ul class="activity-list" id="dashboard-activity-list"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Cyber Threat Education Center -->
+    <section class="section" id="threats">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Threat Education Center</span>
+          <h2 class="section-title">Common Cyber Threats</h2>
+          <p class="section-subtitle">
+            Explore 8 essential cybersecurity threats—how they work, warning signs, real-world examples, prevention steps, and recovery actions.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" id="threat-filters" role="group" aria-label="Filter cyber threats by category">
+          <button type="button" class="filter-btn active" data-threat-filter="all">All Threats (8)</button>
+          <button type="button" class="filter-btn" data-threat-filter="human">Human &amp; Deception</button>
+          <button type="button" class="filter-btn" data-threat-filter="software">Software &amp; Devices</button>
+          <button type="button" class="filter-btn" data-threat-filter="accounts">Accounts &amp; Data</button>
+          <button type="button" class="filter-btn" data-threat-filter="network">Network Risks</button>
+        </div>
+
+        <div class="threats-grid threats-grid-2col" id="threats-grid"></div>
+      </div>
+    </section>
+
+    <!-- 4. Cybersecurity Toolkit -->
+    <section class="section section-alt" id="security-toolkit">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Interactive Security Toolkit</span>
+          <h2 class="section-title">Hands-On Awareness Tools</h2>
+          <p class="section-subtitle">
+            Practice evaluating passwords, spotting phishing clues, and inspecting URL structures safely right inside your browser.
+          </p>
+        </div>
+
+        <div class="toolkit-grid">
+          <!-- Tool A: Password Strength Checker -->
+          <article class="tool-card reveal" id="tool-password">
+            <div class="tool-header">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                </svg>
+              </div>
+              <div>
+                <span class="tool-kicker">Tool 01</span>
+                <h3>Password Strength Checker</h3>
+              </div>
+            </div>
+
+            <p class="tool-intro">
+              Test password length, character variety, and weak patterns locally. Passwords are <strong>never</strong> stored or transmitted.
+            </p>
+
+            <div class="tool-presets">
+              <button type="button" class="preset-btn" data-password-sample="password123">Test Weak Sample</button>
+              <button type="button" class="preset-btn" data-password-sample="Cedar!Cloud#84River">Test Strong Sample</button>
+            </div>
+
+            <div class="form-group">
+              <label for="password-check-input">Enter a sample password to evaluate</label>
+              <div class="input-with-action">
+                <input
+                  type="password"
+                  id="password-check-input"
+                  placeholder="Type a test password (do not use your real password)..."
+                  autocomplete="off"
+                >
+                <button type="button" class="btn btn-outline btn-sm" id="password-visibility-btn" aria-pressed="false">Show</button>
+              </div>
+            </div>
+
+            <div class="tool-actions">
+              <button type="button" class="btn btn-primary btn-sm" id="password-check-btn">Check Strength</button>
+              <button type="button" class="btn btn-outline btn-sm" id="password-clear-btn">Clear</button>
+            </div>
+
+            <div class="meter-wrapper" aria-live="polite">
+              <div class="meter-top">
+                <span>Strength Rating:</span>
+                <strong id="password-strength-label">Waiting for input</strong>
+              </div>
+              <div class="meter-track">
+                <div class="meter-fill" id="password-strength-bar"></div>
+              </div>
+            </div>
+
+            <div class="tool-result-box" id="password-result" aria-live="polite">
+              <p class="empty-state">Enter a sample password above to see character analysis and improvement tips.</p>
+            </div>
+          </article>
+
+          <!-- Tool B: Phishing Awareness Checker -->
+          <article class="tool-card reveal" id="tool-phishing">
+            <div class="tool-header">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <div>
+                <span class="tool-kicker">Tool 02</span>
+                <h3>Phishing Awareness Checker</h3>
+              </div>
+            </div>
+
+            <p class="tool-intro">
+              Paste suspicious email or SMS text to inspect common social engineering clues. This is an educational helper, not a definitive malware or phishing detector.
+            </p>
+
+            <div class="tool-presets">
+              <button type="button" class="preset-btn" data-phishing-sample="suspicious">Load Phishing Sample</button>
+              <button type="button" class="preset-btn" data-phishing-sample="safe">Load Benign Sample</button>
+            </div>
+
+            <div class="form-group">
+              <label for="phishing-input">Message or email text</label>
+              <textarea id="phishing-input" rows="4" placeholder="Paste message text here to look for red flags..."></textarea>
+            </div>
+
+            <div class="tool-actions">
+              <button type="button" class="btn btn-primary btn-sm" id="phishing-analyze-btn">Analyze Text</button>
+              <button type="button" class="btn btn-outline btn-sm" id="phishing-clear-btn">Clear</button>
+            </div>
+
+            <div class="tool-result-box" id="phishing-result" aria-live="polite">
+              <p class="empty-state">Paste a message or load a sample above to view identified warning signs.</p>
+            </div>
+          </article>
+
+          <!-- Tool C: URL Safety Awareness Checker -->
+          <article class="tool-card reveal" id="tool-url">
+            <div class="tool-header">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                  <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+                </svg>
+              </div>
+              <div>
+                <span class="tool-kicker">Tool 03</span>
+                <h3>URL Safety Awareness Checker</h3>
+              </div>
+            </div>
+
+            <p class="tool-intro">
+              Inspect URL formatting, HTTPS usage, and deceptive patterns locally. Submitted URLs are <strong>never</strong> opened or fetched, and clean formatting never guarantees a site is safe.
+            </p>
+
+            <div class="tool-presets">
+              <button type="button" class="preset-btn" data-url-sample="http://login.bank-verify.xn--sample-0va.example/account?token=123">Load Suspicious Sample</button>
+              <button type="button" class="preset-btn" data-url-sample="https://example.org/security-guide">Load Standard HTTPS Sample</button>
+            </div>
+
+            <div class="form-group">
+              <label for="url-check-input">Website URL to inspect</label>
+              <input type="text" id="url-check-input" placeholder="e.g. https://example.org/login">
+            </div>
+
+            <div class="tool-actions">
+              <button type="button" class="btn btn-primary btn-sm" id="url-check-btn">Inspect URL</button>
+              <button type="button" class="btn btn-outline btn-sm" id="url-clear-btn">Clear</button>
+            </div>
+
+            <div class="tool-result-box" id="url-result" aria-live="polite">
+              <p class="empty-state">Enter a URL to inspect its structure without visiting the page.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Interactive Security Tips Center -->
+    <section class="section" id="security-tips">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Security Tips Center</span>
+          <h2 class="section-title">Essential Security Tips</h2>
+          <p class="section-subtitle">
+            Build strong everyday habits across passwords, email, browsing, mobile devices, social media, and public Wi-Fi.
+          </p>
+        </div>
+
+        <!-- Preserved Random Quick Tip Generator -->
+        <div class="quick-tip-box reveal">
+          <div class="quick-tip-info">
+            <h3>Instant Security Tip</h3>
+            <p>Want a quick reminder? Click Quick Tip to reveal a random cybersecurity safety habit.</p>
+          </div>
+          <div class="quick-tip-action">
+            <button id="tip-btn" class="btn btn-primary" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+              </svg>
+              <span>Quick Tip</span>
+            </button>
+          </div>
+          <p id="tip-display" class="tip-output" aria-live="polite"></p>
+        </div>
+
+        <!-- Category Filters for Security Tips -->
+        <div class="filter-bar reveal" id="tip-filters" role="group" aria-label="Filter security tips by category">
+          <button type="button" class="filter-btn active" data-tip-filter="all">All Tips (9)</button>
+          <button type="button" class="filter-btn" data-tip-filter="accounts">Passwords &amp; 2FA</button>
+          <button type="button" class="filter-btn" data-tip-filter="communication">Email &amp; Phishing</button>
+          <button type="button" class="filter-btn" data-tip-filter="browsing">Browsing &amp; Wi-Fi</button>
+          <button type="button" class="filter-btn" data-tip-filter="devices">Devices &amp; Privacy</button>
+        </div>
+
+        <div class="tips-grid" id="tips-grid">
+          <!-- Card 1: Password Safety -->
+          <article class="tip-card reveal" data-tip-category="accounts" data-tip-id="password-safety">
+            <div class="tip-card-top">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"></path>
+                </svg>
+              </div>
+              <span class="tip-number">01</span>
+            </div>
+            <h3>Password Safety</h3>
+            <p class="tip-summary">
+              Create long, unique passwords for every website so a single breach never exposes your other accounts.
+            </p>
+            <div class="tip-details" id="tip-detail-password" aria-hidden="true">
+              <div class="tip-details-inner">
+                <p class="tip-explanation">
+                  Short or reused passwords are the easiest way attackers take over email, social, and banking accounts through automated guessing or leaked databases.
+                </p>
+                <ul class="tip-recommendations">
+                  <li>Use passphrases of at least 12–16 characters mixing random words, numbers, and symbols.</li>
+                  <li>Never reuse the same password across important accounts like email and banking.</li>
+                  <li>Store credentials safely in a reputable password manager instead of browser notes.</li>
+                </ul>
+              </div>
+            </div>
+            <button type="button" class="btn btn-outline tip-read-more-btn" aria-expanded="false" aria-controls="tip-detail-password">Read More</button>
+          </article>
+
+          <!-- Card 2: Two-Factor Authentication -->
+          <article class="tip-card reveal" data-tip-category="accounts" data-tip-id="two-factor">
+            <div class="tip-card-top">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  <path d="M9 12l2 2 4-4"></path>
+                </svg>
+              </div>
+              <span class="tip-number">02</span>
+            </div>
+            <h3>Two-Factor Authentication</h3>
+            <p class="tip-summary">
+              Add a second verification step at login so a stolen password alone cannot unlock your account.
+            </p>
+            <div class="tip-details" id="tip-detail-2fa" aria-hidden="true">
+              <div class="tip-details-inner">
+                <p class="tip-explanation">
+                  Two-Factor Authentication (2FA) requires something you know (your password) plus something you have (an authenticator code or security key) before letting anyone sign in.
+                </p>
+                <ul class="tip-recommendations">
+                  <li>Enable 2FA first on your primary email, banking, and cloud storage accounts.</li>
+                  <li>Prefer authenticator apps or hardware keys over SMS codes when available.</li>
+                  <li>Save your one-time backup recovery codes offline in a secure place.</li>
+                </ul>
+              </div>
+            </div>
+            <button type="button" class="btn btn-outline tip-read-more-btn" aria-expanded="false" aria-controls="tip-detail-2fa">Read More</button>
+          </article>
+
+          <!-- Card 3: Phishing Awareness -->
+          <article class="tip-card reveal" data-tip-category="communication" data-tip-id="phishing-awareness">
+            <div class="tip-card-top">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <span class="tip-number">03</span>
+            </div>
+            <h3>Phishing Awareness</h3>
+            <p class="tip-summary">
+              Spot deceptive emails, texts, and urgent login requests before scammers steal your personal information.
+            </p>
+            <div class="tip-details" id="tip-detail-phishing" aria-hidden="true">
+              <div class="tip-details-inner">
+                <p class="tip-explanation">
+                  Phishing attacks mimic banks, delivery services, or coworkers and pressure you with fake emergencies like "Account Suspended" so you act before checking the details.
+                </p>
+                <ul class="tip-recommendations">
+                  <li>Inspect the full sender email domain rather than trusting the display name alone.</li>
+                  <li>Avoid clicking links in unexpected alerts—open the official site or app directly instead.</li>
+                  <li>Never share passwords, PINs, or verification codes by email, text, or phone.</li>
+                </ul>
+              </div>
+            </div>
+            <button type="button" class="btn btn-outline tip-read-more-btn" aria-expanded="false" aria-controls="tip-detail-phishing">Read More</button>
+          </article>
+
+          <!-- Card 4: Safe Browsing -->
+          <article class="tip-card reveal" data-tip-category="browsing" data-tip-id="safe-browsing">
+            <div class="tip-card-top">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="2" y1="12" x2="22" y2="12"></line>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                </svg>
+              </div>
+              <span class="tip-number">04</span>
+            </div>
+            <h3>Safe Browsing</h3>
+            <p class="tip-summary">
+              Verify website addresses, check for HTTPS encryption, and avoid suspicious downloads or pop-ups.
+            </p>
+            <div class="tip-details" id="tip-detail-browsing" aria-hidden="true">
+              <div class="tip-details-inner">
+                <p class="tip-explanation">
+                  Lookalike websites and fake software download pop-ups often disguise malware or steal payment details entered into untrusted web pages.
+                </p>
+                <ul class="tip-recommendations">
+                  <li>Confirm the address bar shows <strong>https://</strong> and the exact spelled domain before signing in.</li>
+                  <li>Close fake virus-warning pop-ups immediately instead of clicking "Scan" or "Download."</li>
+                  <li>Install browser extensions and apps only from official stores and verified publishers.</li>
+                </ul>
+              </div>
+            </div>
+            <button type="button" class="btn btn-outline tip-read-more-btn" aria-expanded="false" aria-controls="tip-detail-browsing">Read More</button>
+          </article>
+
+          <!-- Card 5: Public Wi-Fi Safety -->
+          <article class="tip-card reveal" data-tip-category="browsing" data-tip-id="public-wifi">
+            <div class="tip-card-top">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M5 12.55a11 11 0 0 1 14.08 0"></path>
+                  <path d="M1.42 9a16 16 0 0 1 21.16 0"></path>
+                  <path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path>
+                  <line x1="12" y1="20" x2="12.01" y2="20"></line>
+                </svg>
+              </div>
+              <span class="tip-number">05</span>
+            </div>
+            <h3>Public Wi-Fi Safety</h3>
+            <p class="tip-summary">
+              Protect your personal data on open café, hotel, and airport Wi-Fi networks that anyone can join.
+            </p>
+            <div class="tip-details" id="tip-detail-wifi" aria-hidden="true">
+              <div class="tip-details-inner">
+                <p class="tip-explanation">
+                  Unencrypted public Wi-Fi hotspots make it easier for nearby attackers to intercept unencrypted traffic or set up fake twin networks with similar names.
+                </p>
+                <ul class="tip-recommendations">
+                  <li>Avoid banking, shopping, or entering sensitive passwords over open public Wi-Fi.</li>
+                  <li>Switch to your phone's cellular hotspot or a trusted VPN when handling private tasks.</li>
+                  <li>Turn off automatic Wi-Fi connection and file sharing when traveling.</li>
+                </ul>
+              </div>
+            </div>
+            <button type="button" class="btn btn-outline tip-read-more-btn" aria-expanded="false" aria-controls="tip-detail-wifi">Read More</button>
+          </article>
+
+          <!-- Card 6: Software Updates -->
+          <article class="tip-card reveal" data-tip-category="devices" data-tip-id="software-updates">
+            <div class="tip-card-top">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="23 4 23 10 17 10"></polyline>
+                  <polyline points="1 20 1 14 7 14"></polyline>
+                  <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
+                </svg>
+              </div>
+              <span class="tip-number">06</span>
+            </div>
+            <h3>Software Updates</h3>
+            <p class="tip-summary">
+              Keep your operating system, web browser, and apps updated to close known security gaps quickly.
+            </p>
+            <div class="tip-details" id="tip-detail-updates" aria-hidden="true">
+              <div class="tip-details-inner">
+                <p class="tip-explanation">
+                  Hackers frequently target outdated browsers and operating systems because security researchers publicly document fixed flaws once updates are released.
+                </p>
+                <ul class="tip-recommendations">
+                  <li>Enable automatic updates for your operating system, web browser, and antivirus tools.</li>
+                  <li>Restart your computer or phone promptly when security patches finish downloading.</li>
+                  <li>Remove old, unused apps and browser extensions that no longer receive updates.</li>
+                </ul>
+              </div>
+            </div>
+            <button type="button" class="btn btn-outline tip-read-more-btn" aria-expanded="false" aria-controls="tip-detail-updates">Read More</button>
+          </article>
+
+          <!-- Card 7: Email Security -->
+          <article class="tip-card reveal" data-tip-category="communication" data-tip-id="email-security">
+            <div class="tip-card-top">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+                </svg>
+              </div>
+              <span class="tip-number">07</span>
+            </div>
+            <h3>Email Security</h3>
+            <p class="tip-summary">
+              Guard your inbox closely—it acts as the password-reset hub for nearly every online account you own.
+            </p>
+            <div class="tip-details" id="tip-detail-email" aria-hidden="true">
+              <div class="tip-details-inner">
+                <p class="tip-explanation">
+                  If an attacker accesses your primary email inbox, they can trigger password resets on banking, shopping, and social accounts.
+                </p>
+                <ul class="tip-recommendations">
+                  <li>Be cautious with unexpected attachments (especially ZIP, DOCM, HTML, or executable files).</li>
+                  <li>Review connected third-party apps and forwarding rules in your email settings periodically.</li>
+                  <li>Use separate email aliases or secondary addresses for newsletters and low-trust signups.</li>
+                </ul>
+              </div>
+            </div>
+            <button type="button" class="btn btn-outline tip-read-more-btn" aria-expanded="false" aria-controls="tip-detail-email">Read More</button>
+          </article>
+
+          <!-- Card 8: Mobile Device Security -->
+          <article class="tip-card reveal" data-tip-category="devices" data-tip-id="mobile-security">
+            <div class="tip-card-top">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
+                  <line x1="12" y1="18" x2="12.01" y2="18"></line>
+                </svg>
+              </div>
+              <span class="tip-number">08</span>
+            </div>
+            <h3>Mobile Device Security</h3>
+            <p class="tip-summary">
+              Protect smartphones and tablets with strong screen locks, verified app stores, and permission reviews.
+            </p>
+            <div class="tip-details" id="tip-detail-mobile" aria-hidden="true">
+              <div class="tip-details-inner">
+                <p class="tip-explanation">
+                  Phones carry banking apps, authenticator codes, and personal messages, making physical theft and malicious apps major risks.
+                </p>
+                <ul class="tip-recommendations">
+                  <li>Use a 6+ digit PIN or biometric lock paired with automatic screen timeout.</li>
+                  <li>Install apps only from official Apple App Store or Google Play listings and check reviews.</li>
+                  <li>Revoke unnecessary camera, microphone, SMS, and location permissions from apps.</li>
+                </ul>
+              </div>
+            </div>
+            <button type="button" class="btn btn-outline tip-read-more-btn" aria-expanded="false" aria-controls="tip-detail-mobile">Read More</button>
+          </article>
+
+          <!-- Card 9: Social Media Privacy -->
+          <article class="tip-card reveal" data-tip-category="devices" data-tip-id="social-privacy">
+            <div class="tip-card-top">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                  <circle cx="12" cy="12" r="3"></circle>
+                </svg>
+              </div>
+              <span class="tip-number">09</span>
+            </div>
+            <h3>Social Media Privacy</h3>
+            <p class="tip-summary">
+              Limit public personal details so scammers cannot use birthdays, travel plans, or workplace info against you.
+            </p>
+            <div class="tip-details" id="tip-detail-social" aria-hidden="true">
+              <div class="tip-details-inner">
+                <p class="tip-explanation">
+                  Attackers harvest public social profiles to craft convincing pretexting scams and guess answers to common account security questions.
+                </p>
+                <ul class="tip-recommendations">
+                  <li>Set profile visibility and friend lists to private rather than public by default.</li>
+                  <li>Avoid posting boarding passes, home addresses, full birthdates, or real-time vacation updates.</li>
+                  <li>Verify unexpected messages from friends asking for money or verification codes via another channel.</li>
+                </ul>
+              </div>
+            </div>
+            <button type="button" class="btn btn-outline tip-read-more-btn" aria-expanded="false" aria-controls="tip-detail-social">Read More</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Cybersecurity Knowledge Center -->
+    <section class="section section-alt" id="knowledge-center">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Cybersecurity Knowledge Center</span>
+          <h2 class="section-title">Searchable Security Glossary</h2>
+          <p class="section-subtitle">
+            Browse beginner-to-advanced terms across networking, encryption, authentication, firewalls, malware, and core security concepts.
+          </p>
+        </div>
+
+        <div class="glossary-controls reveal">
+          <div class="glossary-search-wrap">
+            <label for="glossary-search" class="sr-only">Search cybersecurity terms</label>
+            <input
+              type="search"
+              id="glossary-search"
+              placeholder="Search terms (e.g. Firewall, Encryption, Zero Trust, VPN)..."
+            >
+            <button type="button" class="btn btn-outline btn-sm" id="glossary-clear-btn">Reset</button>
+          </div>
+
+          <div class="filter-bar" id="glossary-filters" role="group" aria-label="Filter glossary by domain">
+            <button type="button" class="filter-btn active" data-glossary-filter="all">All Topics</button>
+            <button type="button" class="filter-btn" data-glossary-filter="networking">Networking</button>
+            <button type="button" class="filter-btn" data-glossary-filter="encryption">Encryption</button>
+            <button type="button" class="filter-btn" data-glossary-filter="authentication">Authentication</button>
+            <button type="button" class="filter-btn" data-glossary-filter="firewalls">Firewalls &amp; Defense</button>
+            <button type="button" class="filter-btn" data-glossary-filter="malware">Malware</button>
+            <button type="button" class="filter-btn" data-glossary-filter="fundamentals">Fundamentals</button>
+          </div>
+        </div>
+
+        <p class="glossary-count" id="glossary-count" aria-live="polite"></p>
+        <div class="glossary-grid" id="glossary-grid"></div>
+      </div>
+    </section>
+
+    <!-- 7. Advanced Interactive Cybersecurity Quiz -->
+    <section class="section" id="quiz">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Interactive Assessment</span>
+          <h2 class="section-title">CyberSafe Awareness Quiz</h2>
+          <p class="section-subtitle">
+            Choose a difficulty level—30+ original questions with randomized order, instant explanations, performance analysis, and badges.
+          </p>
+        </div>
+
+        <div class="quiz-level-bar reveal" id="quiz-level-bar" role="group" aria-label="Select quiz difficulty">
+          <button type="button" class="filter-btn active" data-quiz-level="beginner">Beginner (10)</button>
+          <button type="button" class="filter-btn" data-quiz-level="intermediate">Intermediate (10)</button>
+          <button type="button" class="filter-btn" data-quiz-level="advanced">Advanced (10)</button>
+        </div>
+
+        <div class="quiz-card reveal" id="quiz-container">
+          <div class="quiz-top">
+            <span class="quiz-progress" id="quiz-progress">Question 1 of 10</span>
+            <span class="quiz-level-badge" id="quiz-level-badge">Beginner</span>
+            <span class="quiz-score" id="quiz-score">Score: 0</span>
+          </div>
+
+          <div class="quiz-bar-track" aria-hidden="true">
+            <div class="quiz-bar-fill" id="quiz-bar-fill"></div>
+          </div>
+
+          <div class="quiz-nav-dots" id="quiz-nav-dots" aria-label="Question navigator"></div>
+
+          <h3 class="quiz-question" id="quiz-question">Loading question...</h3>
+
+          <div class="quiz-options" id="quiz-options"></div>
+
+          <p class="quiz-feedback" id="quiz-feedback" aria-live="polite"></p>
+
+          <div class="quiz-summary" id="quiz-summary" hidden></div>
+
+          <div class="quiz-controls">
+            <button type="button" class="btn btn-outline" id="quiz-prev-btn" hidden>Previous Question</button>
+            <button type="button" class="btn btn-primary" id="quiz-next-btn" hidden>Next Question</button>
+            <button type="button" class="btn btn-primary" id="quiz-finish-btn" hidden>View Results</button>
+            <button type="button" class="btn btn-outline" id="quiz-restart-btn" hidden>Retake Quiz</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. User Profile & Learning Progress -->
+    <section class="section section-alt" id="my-progress">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Local Demo Profile</span>
+          <h2 class="section-title">My Learning Progress</h2>
+          <p class="section-subtitle">
+            Customize your display name, inspect completed modules and quiz scores, and track unlocked achievement badges.
+          </p>
+        </div>
+
+        <div class="notice-banner reveal" role="note">
+          <strong>Privacy Notice:</strong> This demo profile stores your display name, study progress, and quiz results locally in your browser using <code>localStorage</code>. It is not secure user authentication—never enter real passwords or sensitive personal data.
+        </div>
+
+        <div class="progress-grid">
+          <div class="dashboard-panel reveal">
+            <div class="panel-header">
+              <h3>Demo Profile Settings</h3>
+              <span class="panel-badge">Local Storage</span>
+            </div>
+
+            <form id="profile-form" class="profile-form" novalidate>
+              <div class="form-group">
+                <label for="profile-name-input">Display Name</label>
+                <div class="input-with-action">
+                  <input type="text" id="profile-name-input" maxlength="30" placeholder="Enter display name (e.g. Alex)">
+                  <button type="submit" class="btn btn-primary btn-sm">Save Name</button>
+                </div>
+              </div>
+              <p class="form-status" id="profile-status" aria-live="polite"></p>
+            </form>
+
+            <div class="progress-meters">
+              <div class="bar-row">
+                <div class="bar-meta"><span>Threats Completed</span><strong id="prog-threats-text">0 / 8</strong></div>
+                <div class="bar-track"><div class="bar-fill" id="prog-threats-bar"></div></div>
+              </div>
+              <div class="bar-row">
+                <div class="bar-meta"><span>Security Tips Reviewed</span><strong id="prog-tips-text">0 / 9</strong></div>
+                <div class="bar-track"><div class="bar-fill" id="prog-tips-bar"></div></div>
+              </div>
+              <div class="bar-row">
+                <div class="bar-meta"><span>Toolkit Tools Used</span><strong id="prog-tools-text">0 / 4</strong></div>
+                <div class="bar-track"><div class="bar-fill" id="prog-tools-bar"></div></div>
+              </div>
+              <div class="bar-row">
+                <div class="bar-meta"><span>Quiz Levels Completed</span><strong id="prog-quiz-text">0 / 3</strong></div>
+                <div class="bar-track"><div class="bar-fill" id="prog-quiz-bar"></div></div>
+              </div>
+            </div>
+
+            <div class="reset-zone">
+              <button type="button" class="btn btn-outline btn-sm" id="reset-progress-btn">Reset Demo Progress</button>
+              <span class="reset-confirm-group" id="reset-confirm-group" hidden>
+                <span>Clear all saved progress?</span>
+                <button type="button" class="btn btn-danger btn-sm" id="confirm-reset-btn">Confirm Reset</button>
+                <button type="button" class="btn btn-outline btn-sm" id="cancel-reset-btn">Cancel</button>
+              </span>
+            </div>
+          </div>
+
+          <div class="dashboard-panel reveal">
+            <div class="panel-header">
+              <h3>Achievement Badges</h3>
+              <span class="panel-badge" id="badges-count">0 / 6 Unlocked</span>
+            </div>
+            <div class="badges-grid" id="badges-grid"></div>
+          </div>
+        </div>
+
+        <div class="progress-grid progress-bottom-grid">
+          <div class="dashboard-panel reveal">
+            <div class="panel-header">
+              <h3>Quiz Score History</h3>
+              <span class="panel-badge" id="history-count">0 Attempts</span>
+            </div>
+            <ul class="history-list" id="quiz-history-list"></ul>
+          </div>
+
+          <div class="dashboard-panel reveal">
+            <div class="panel-header">
+              <h3>Recent Activity Log</h3>
+              <span class="panel-badge">Session &amp; Local</span>
+            </div>
+            <ul class="activity-list" id="profile-activity-list"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Contact & Feedback -->
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">Contact &amp; Feedback</h2>
+          <p class="section-subtitle">
+            Have a question about online safety, want to suggest a new topic, or share feedback on CyberSafe 2.0? Use the form below.
+          </p>
+
+          <div class="contact-details">
+            <div class="contact-detail-item">
+              <span class="detail-label">Project Contact</span>
+              <span class="detail-value">hello@cybersafe-learning.org</span>
+            </div>
+            <div class="contact-detail-item">
+              <span class="detail-label">Static Site Notice</span>
+              <span class="detail-value">Form input is validated locally in your browser. No backend server is configured, so messages are not transmitted externally.</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="contact-name">Your Name</label>
+            <input type="text" id="contact-name" name="name" placeholder="Enter your name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="contact-email">Email Address</label>
+            <input type="email" id="contact-email" name="email" placeholder="you@example.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="contact-topic">Topic</label>
+            <select id="contact-topic" name="topic">
+              <option value="general">General Question</option>
+              <option value="phishing">Report a Phishing Pattern</option>
+              <option value="toolkit">Toolkit Suggestion</option>
+              <option value="feedback">Website Feedback</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Validate &amp; Preview Submission</button>
+            <button type="button" class="btn btn-outline" id="contact-reset-btn">Reset Form</button>
+          </div>
+          <p class="form-status" id="contact-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modern Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand">
+          <span class="brand-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              <path d="M9 12l2 2 4-4"></path>
+            </svg>
+          </span>
+          <span class="brand-text">Cyber<span>Safe</span> <em class="brand-version">2.0</em></span>
+        </a>
+        <p>Stay Safe. Stay Smart. Stay Secure. Interactive cybersecurity education built with HTML5, CSS3, and Vanilla JavaScript.</p>
+      </div>
+
+      <div class="footer-column">
+        <h4>Platform</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#dashboard">Dashboard</a></li>
+          <li><a href="#threats">Threats</a></li>
+          <li><a href="#security-toolkit">Security Toolkit</a></li>
+          <li><a href="#security-tips">Security Tips</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Learning &amp; Support</h4>
+        <ul>
+          <li><a href="#knowledge-center">Knowledge Center</a></li>
+          <li><a href="#quiz">Quiz</a></li>
+          <li><a href="#my-progress">My Progress</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 CyberSafe 2.0. Built for interactive cybersecurity awareness.</p>
+      <a href="#home" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
